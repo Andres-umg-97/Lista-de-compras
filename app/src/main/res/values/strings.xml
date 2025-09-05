@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Lista de compras</string>
+
+    <!-- Strings para la aplicación -->
+    <string name="add_product">Agregar Producto</string>
+    <string name="product_name">Nombre del producto</string>
+    <string name="add">Agregar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_product">Eliminar producto</string>
+    <string name="delete_confirmation">¿Está seguro que desea eliminar este producto?</string>
+    <string name="product_added">Producto agregado</string>
+    <string name="product_deleted">Producto eliminado</string>
+    <string name="product_purchased">Producto comprado</string>
+    <string name="product_pending">Producto pendiente</string>
+    <string name="enter_valid_name">Ingrese un nombre válido</string>
+    <string name="no_products">No hay productos en la lista</string>
+    <string name="report">Reporte</string>
+    <string name="shopping_report">Reporte de Compras</string>
+    <string name="statistics">Estadísticas</string>
+    <string name="total_products">Total de productos: %d</string>
+    <string name="pending_products">Pendientes: %d</string>
+    <string name="purchased_products">Comprados: %d</string>
+    <string name="select_date">Seleccionar Fecha</string>
+    <string name="all">Todos</string>
+    <string name="pending">Pendientes</string>
+    <string name="purchased">Comprados</string>
+    <string name="by_date">Por Fecha</string>
+</resources>

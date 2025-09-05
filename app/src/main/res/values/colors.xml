@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores personalizados para la aplicación -->
+    <color name="primary_color">#FF2196F3</color>
+    <color name="primary_variant">#FF1976D2</color>
+    <color name="secondary_color">#FF4CAF50</color>
+    <color name="surface_color">#FFFFFFFF</color>
+    <color name="background_color">#FFF5F5F5</color>
+    <color name="error_color">#FFF44336</color>
+
+    <!-- Colores para estados -->
+    <color name="pending_color">#FFFF9800</color>
+    <color name="purchased_color">#FF4CAF50</color>
+</resources>
